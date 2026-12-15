@@ -1,0 +1,13 @@
+{
+  "name": "metetrader-smart-money-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Autonomous Solana smart-money research & paper-trading agent (Long Tail hackathon, AI Agents track)",
+  "scripts": {
+    "scan": "node src/market_scan.mjs",
+    "brief": "node src/daily_brief.mjs",
+    "dashboard": "node src/dashboard.mjs sample docs/dashboard.html",
+    "screenshots": "node src/render_svg.mjs"
+  },
+  "license": "MIT"
+}
