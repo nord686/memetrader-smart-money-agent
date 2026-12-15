@@ -1,0 +1,120 @@
+{
+  "mode": "dry-run",
+  "risk": {
+    "risk_per_trade_pct": 1,
+    "stop_loss_pct": 30,
+    "take_profit": [
+      50,
+      100
+    ],
+    "tp_sell_pct": [
+      25,
+      25
+    ],
+    "trailing_stop_pct": 18,
+    "max_daily_loss_pct": 3,
+    "max_drawdown_pct": 10,
+    "max_open_positions": 3,
+    "tier_active_rule": "tierFor(totalEquity - reserveUsd): micro <$25, small <$100, standard >=$100"
+  },
+  "safety": {
+    "min_liquidity_usd": 10000,
+    "max_top10_holders_pct": 50,
+    "min_age_minutes": 15,
+    "max_slippage_pct": 5,
+    "require_mint_revoked": true,
+    "require_freeze_off": true,
+    "require_lp_burned_or_locked": true,
+    "max_sell_tax_pct": 0,
+    "no_bundlers": true,
+    "min_volume24h_usd": 25000,
+    "min_holders": 50
+  },
+  "entry": {
+    "buy_type": "limit",
+    "min_mcap_usd": 50000,
+    "max_mcap_usd": 5000000
+  },
+  "paper_costs": {
+    "fee_pct_per_side": 1,
+    "slippage_pct_per_side": 1,
+    "note": "Paper fills: 2%/side (1% fee + 1% slippage), round trip 4%; fee-aware entry adds fixed network cost (base+priority ~$0.007/side) relative to ticket size. Live: ATA rent ~0.00204 SOL is refundable on closeAccount.",
+    "fixed_fee_usd_per_side": 0.007
+  },
+  "paper_start_equity": 10,
+  "paper_universe": "whole crypto market: Solana DEX memes/alt + CoinPaprika global tier (top coins, 1h/24h movers, losers)",
+  "global_tier": {
+    "note": "CoinPaprika global tier added to server universe 2026-12-15: top-25 mcap + 1h/24h movers + 24h losers; alt class cap 1 of 3 positions; risk same 1%.",
+    "alt_classes": [
+      "major",
+      "lst",
+      "infra"
+    ],
+    "max_alt_positions": 1,
+    "entry_sort": "momentum_priority(h1+0.5*h6) then volume"
+  },
+  "live_min_notional_note": "Superseded: deposit tiers make $5-10 start viable. Micro ticket $1-2 covers refundable ATA rent (~0.00204 SOL) + priority ~$0.007/side + 4% slippage; live_exec must close token ATA after full exit to recover rent. Tier params mirrored in worker.mjs CFG.tiers and config.risk_tiers.",
+  "risk_tiers": {
+    "note": "Deposit-scaled risk (2026-12-15, explicit user permission): viable $5-10 start, compound and graduate. risk declines as equity grows; micro/small daily & DD limits widened only because 1 trade stop exceeds 3% of a $5-10 account. Reserves lock part of realized wins.",
+    "micro": {
+      "upTo": 25,
+      "risk_per_trade_pct": 4,
+      "stop_loss_pct": 20,
+      "take_profit": [
+        50,
+        100
+      ],
+      "tp_sell_pct": [
+        50,
+        25
+      ],
+      "trailing_stop_pct": 15,
+      "max_open_positions": 1,
+      "max_daily_loss_pct": 8,
+      "max_drawdown_pct": 20,
+      "min_notional_usd": 1.0,
+      "min_edge_pct": 6,
+      "profit_reserve_pct": 20
+    },
+    "small": {
+      "upTo": 100,
+      "risk_per_trade_pct": 3,
+      "stop_loss_pct": 25,
+      "take_profit": [
+        50,
+        100
+      ],
+      "tp_sell_pct": [
+        50,
+        25
+      ],
+      "trailing_stop_pct": 18,
+      "max_open_positions": 2,
+      "max_daily_loss_pct": 5,
+      "max_drawdown_pct": 15,
+      "min_notional_usd": 1.5,
+      "min_edge_pct": 5,
+      "profit_reserve_pct": 10
+    },
+    "standard": {
+      "upTo": 1000000000000.0,
+      "risk_per_trade_pct": 1,
+      "stop_loss_pct": 30,
+      "take_profit": [
+        50,
+        100
+      ],
+      "tp_sell_pct": [
+        25,
+        25
+      ],
+      "trailing_stop_pct": 18,
+      "max_open_positions": 3,
+      "max_daily_loss_pct": 3,
+      "max_drawdown_pct": 10,
+      "min_notional_usd": 0,
+      "min_edge_pct": 4,
+      "profit_reserve_pct": 0
+    }
+  }
+}

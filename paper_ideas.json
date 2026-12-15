@@ -1,0 +1,157 @@
+{
+  "updatedAt": "2026-12-15T15:41:10.532Z",
+  "active": [
+    {
+      "symbol": "BROK",
+      "type": "momentum_breakout",
+      "entry": 0.001791,
+      "stop": 0.0012537,
+      "tp1": 0.0026865,
+      "lastPrice": 0.001875,
+      "tp1Hit": false,
+      "expectedPct": 20,
+      "netExpectedPct": 16,
+      "score": 0.56,
+      "openedAt": "2026-12-15T13:08:00.830Z",
+      "structure": {}
+    },
+    {
+      "symbol": "TWO",
+      "type": "momentum_breakout",
+      "entry": 0.005126,
+      "stop": 0.0035882,
+      "tp1": 0.007689,
+      "lastPrice": 0.005389,
+      "tp1Hit": false,
+      "expectedPct": 12.52,
+      "netExpectedPct": 8.52,
+      "score": 0.2983,
+      "openedAt": "2026-12-15T13:08:00.835Z",
+      "structure": {}
+    },
+    {
+      "symbol": "PENGUIN",
+      "type": "oversold_bounce",
+      "entry": 0.0008005,
+      "stop": 0.00056035,
+      "tp1": 0.00120075,
+      "lastPrice": 0.0008124,
+      "tp1Hit": false,
+      "expectedPct": 10.05,
+      "netExpectedPct": 6.05,
+      "score": 0.19039999999999999,
+      "openedAt": "2026-12-15T13:08:00.835Z",
+      "structure": {}
+    },
+    {
+      "symbol": "SANTAHAT",
+      "type": "momentum_breakout",
+      "entry": 0.0001648,
+      "stop": 0.00011536,
+      "tp1": 0.0002472,
+      "lastPrice": 0.0001183,
+      "tp1Hit": false,
+      "expectedPct": 20,
+      "netExpectedPct": 16,
+      "score": 0.44799999999999995,
+      "openedAt": "2026-12-15T13:17:14.782Z",
+      "structure": {}
+    },
+    {
+      "symbol": "HAMX",
+      "type": "momentum_breakout",
+      "entry": 0.0001543,
+      "stop": 0.00010801,
+      "tp1": 0.00023145,
+      "lastPrice": 0.0001333,
+      "tp1Hit": false,
+      "expectedPct": 12.54,
+      "netExpectedPct": 8.54,
+      "score": 0.2391,
+      "openedAt": "2026-12-15T13:17:14.783Z",
+      "structure": {}
+    },
+    {
+      "symbol": "Pikku",
+      "type": "momentum_breakout",
+      "entry": 0.0005744,
+      "stop": 0.00045952,
+      "tp1": 0.0008616,
+      "lastPrice": 0.0006408,
+      "tp1Hit": false,
+      "expectedPct": 20,
+      "netExpectedPct": 15.3,
+      "score": 0.419,
+      "openedAt": "2026-12-15T14:30:55.251Z",
+      "structure": {
+        "insiderNetworksPct": 8.05,
+        "top10NonPoolPct": 24.36,
+        "totalHolders": 4327,
+        "multiplier": 0.798
+      }
+    },
+    {
+      "symbol": "LAST",
+      "type": "momentum_breakout",
+      "entry": 0.0004199,
+      "stop": 0.00033592,
+      "tp1": 0.00062985,
+      "lastPrice": 0.0004199,
+      "tp1Hit": false,
+      "expectedPct": 20,
+      "netExpectedPct": 15.31,
+      "score": 0.4226,
+      "openedAt": "2026-12-15T15:41:10.530Z",
+      "structure": {
+        "insiderNetworksPct": 2.51,
+        "top10NonPoolPct": 20.69,
+        "totalHolders": 2128,
+        "multiplier": 0.955,
+        "conyrMultiplier": 0.8
+      }
+    },
+    {
+      "symbol": "BITCAT",
+      "type": "post_listing",
+      "entry": 0.00008917,
+      "stop": 0.000071336,
+      "tp1": 0.000133755,
+      "lastPrice": 0.00008917,
+      "tp1Hit": false,
+      "expectedPct": 20,
+      "netExpectedPct": 15.31,
+      "score": 0.3234,
+      "openedAt": "2026-12-15T15:41:10.532Z",
+      "structure": {
+        "insiderNetworksPct": 0,
+        "top10NonPoolPct": 23.31,
+        "totalHolders": 745,
+        "multiplier": 0.86,
+        "conyrMultiplier": 0.8
+      }
+    }
+  ],
+  "closed": [
+    {
+      "symbol": "ORDYNALS",
+      "status": "stopped",
+      "exitPct": -33.55,
+      "pnlPctNet": -38.25,
+      "closedAt": "2026-12-15T14:30:55.250Z"
+    },
+    {
+      "symbol": "ORDILINK",
+      "status": "stopped",
+      "exitPct": -38.9,
+      "pnlPctNet": -43.59,
+      "closedAt": "2026-12-15T15:35:35.161Z"
+    },
+    {
+      "symbol": "UEI",
+      "status": "trailing_stop",
+      "exitPct": 42.03,
+      "pnlPctNet": 37.34,
+      "closedAt": "2026-12-15T15:35:35.161Z"
+    }
+  ]
+}

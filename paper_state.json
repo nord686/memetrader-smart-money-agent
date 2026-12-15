@@ -1,0 +1,71 @@
+{
+  "createdAt": "2026-12-15T14:15:55.000Z",
+  "updatedAt": "2026-12-15T15:30:56.710Z",
+  "startEquity": 10,
+  "equity": 10.0871,
+  "realizedUsd": 0.0871,
+  "unrealizedUsd": 0.0717,
+  "peakEquity": 10.3509,
+  "totalEquity": 10.1588,
+  "positions": [
+    {
+      "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "symbol": "SKYNET",
+      "entry": 0.00115668,
+      "rawEntry": 0.001134,
+      "notional": 0.33,
+      "riskUsd": 0.1,
+      "stop": 0.000809676,
+      "tp1": 0.00173502,
+      "tp2": 0.00231336,
+      "high": 0.00157,
+      "remainingPct": 100,
+      "tp1Done": false,
+      "tp2Done": false,
+      "openedAt": "2026-12-15T14:17:08.752Z",
+      "lastPrice": 0.001371,
+      "ageMin": 139601,
+      "top10": 31.9,
+      "score": 201,
+      "assetClass": "meme",
+      "source": "geckoterminal_trending"
+    },
+    {
+      "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "symbol": "Pikku",
+      "entry": 0.000607512,
+      "rawEntry": 0.0005956,
+      "notional": 0.34,
+      "riskUsd": 0.1,
+      "stop": 0.0004252584,
+      "tp1": 0.000911268,
+      "tp2": 0.001215024,
+      "high": 0.0007005,
+      "remainingPct": 100,
+      "tp1Done": false,
+      "tp2Done": false,
+      "openedAt": "2026-12-15T14:20:55.983Z",
+      "lastPrice": 0.0006263,
+      "ageMin": 11297,
+      "top10": 27.7,
+      "score": 1,
+      "assetClass": "meme",
+      "source": "geckoterminal_trending"
+    }
+  ],
+  "opened": 3,
+  "closed": 1,
+  "day": {
+    "date": "2026-12-15",
+    "startEquity": 10,
+    "realizedUsd": 0.0871
+  },
+  "lastTickAt": "2026-12-15T15:30:56.710Z",
+  "halted": null,
+  "cooldown": {
+    "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump": 1797348056853
+  },
+  "reserveUsd": 0.0175,
+  "tier": "micro",
+  "availableEquity": 10.1413
+}

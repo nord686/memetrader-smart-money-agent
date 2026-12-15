@@ -1,0 +1,99 @@
+[
+  {
+    "t": "2026-12-15T14:17:08.752Z",
+    "type": "open",
+    "symbol": "SKYNET",
+    "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+    "price": 0.00115668,
+    "triggerPrice": 0.001134,
+    "notional": 0.33,
+    "pnlUsd": 0,
+    "equityAfter": 10,
+    "meta": {
+      "top10": 31.9,
+      "score": 201,
+      "insiderNetworksPct": null,
+      "top10NonPoolPct": null,
+      "totalHolders": null,
+      "liq": 108504,
+      "vol": 766602,
+      "mcap": 1134636,
+      "ageMin": 139601,
+      "assetClass": "meme",
+      "source": "geckoterminal_trending",
+      "costPctPerSide": 0.02
+    }
+  },
+  {
+    "t": "2026-12-15T14:20:55.983Z",
+    "type": "open",
+    "symbol": "Pikku",
+    "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+    "price": 0.000607512,
+    "triggerPrice": 0.0005956,
+    "notional": 0.34,
+    "pnlUsd": 0,
+    "equityAfter": 10,
+    "meta": {
+      "top10": 27.7,
+      "score": 1,
+      "insiderNetworksPct": 8.05,
+      "top10NonPoolPct": 24.36,
+      "totalHolders": 4300,
+      "liq": 59059,
+      "vol": 590077,
+      "mcap": 595628,
+      "ageMin": 11297,
+      "assetClass": "meme",
+      "source": "geckoterminal_trending",
+      "costPctPerSide": 0.02
+    }
+  },
+  {
+    "t": "2026-12-15T14:30:55.998Z",
+    "type": "open",
+    "symbol": "UEI",
+    "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+    "price": 0.000571404,
+    "triggerPrice": 0.0005602,
+    "notional": 0.33,
+    "pnlUsd": 0,
+    "equityAfter": 10,
+    "meta": {
+      "top10": 10.4,
+      "score": 1,
+      "insiderNetworksPct": 0,
+      "top10NonPoolPct": 6.5,
+      "totalHolders": 10220,
+      "liq": 48846,
+      "vol": 227879,
+      "mcap": 560256,
+      "ageMin": 4089,
+      "assetClass": "meme",
+      "source": "dexscreener_profiles",
+      "costPctPerSide": 0.02
+    }
+  },
+  {
+    "t": "2026-12-15T15:10:55.978Z",
+    "type": "tp1",
+    "symbol": "UEI",
+    "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+    "price": 0.0008399639,
+    "triggerPrice": 0.000857106,
+    "pct": 25,
+    "pnlUsd": 0.0388,
+    "equityAfter": 10.04
+  },
+  {
+    "t": "2026-12-15T15:20:56.110Z",
+    "type": "trail",
+    "symbol": "UEI",
+    "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+    "price": 0.000682864,
+    "triggerPrice": 0.0006968,
+    "pct": 75,
+    "pnlUsd": 0.0483,
+    "equityAfter": 10.09
+  }
+]

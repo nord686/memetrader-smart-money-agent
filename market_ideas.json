@@ -1,0 +1,1492 @@
+{
+  "at": "2026-12-15T15:41:10.534Z",
+  "regime": {
+    "label": "risk-off (majors 1h down) + CG risk-off",
+    "factor": 0.85,
+    "coingeckoTop10Avg24h": -3.35,
+    "coingeckoRegime": "risk-off"
+  },
+  "costPct": 4.69,
+  "minExpectedPct": 9.38,
+  "universe": 35,
+  "eligible": 10,
+  "rejected": 25,
+  "rejectReasons": {
+    "rug_risk": 17,
+    "liq<N": 13,
+    "lp_locked<N": 4,
+    "insider_networks>N%": 6,
+    "topN>N": 19,
+    "topN_nonpool>N": 16,
+    "lp_locked_usd<N": 12,
+    "mint_authority": 4,
+    "freeze_authority": 4,
+    "lp_lock_unknown": 2,
+    "volN<N": 2
+  },
+  "top": [
+    {
+      "kind": "solana_dex",
+      "type": "momentum_breakout",
+      "symbol": "UEI",
+      "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+      "source": "dexscreener_profiles",
+      "origin": "server_pass",
+      "assetClass": "meme",
+      "entry": 0.0007297,
+      "stop": 0.00058376,
+      "tp1": 0.00109455,
+      "tp2": 0.0014594,
+      "expectedPct": 20,
+      "costPct": 4.69,
+      "netExpectedPct": 15.31,
+      "score": 0.4424,
+      "chSource": "dexscreener",
+      "ch": {
+        "m5": 32.94,
+        "m15": 0,
+        "h1": 18.17,
+        "h6": 112,
+        "h24": 543
+      },
+      "liq": 56055,
+      "vol24": 431782,
+      "volH1": 187523,
+      "ageMin": 4160,
+      "riskUsd": 0.41,
+      "notional": 2.03,
+      "tier": "micro",
+      "expectedNetUsd": 0.31,
+      "structure": {
+        "rawTop10Pct": 9.34,
+        "top10NonPoolPct": 5.67,
+        "insiderNetworksPct": 0,
+        "insiderNetworksCount": 0,
+        "graphInsidersDetected": 0,
+        "lpLockedPct": 100,
+        "lpLockedUsd": 55149,
+        "totalHolders": 11148,
+        "buyRatioH1": 0.63,
+        "buyRatioM5": 0.641,
+        "volAccel": 10.42,
+        "avgTradeH1": 59.29,
+        "liqTurnover": 7.7,
+        "washSuspect": false,
+        "flags": [
+          "conyr_bundle_risk"
+        ],
+        "multiplier": 1.012,
+        "holderDelta": {
+          "prevAt": "2026-12-15T15:35:34.650Z",
+          "minutesAgo": 5,
+          "newTop": 1,
+          "exited": 1,
+          "increased": 0,
+          "decreased": 0,
+          "newTopPctSum": 0.39,
+          "exitedPctSum": 0.33,
+          "holdersPrev": 11080,
+          "holdersNow": 11148,
+          "holdersDelta": 68,
+          "holdersPerHour": 816,
+          "detail": {
+            "newTop": [
+              {
+                "pct": 0.39,
+                "insider": false
+              }
+            ],
+            "exited": [
+              {
+                "prevPct": 0.33
+              }
+            ],
+            "increased": [],
+            "decreased": []
+          }
+        },
+        "boost": null,
+        "kol": null,
+        "smartMoneyScore": -2.1,
+        "freshTopBuyers": 3,
+        "agedAccumulators": 0,
+        "freshTopHolders": 1,
+        "tradeFlow": {
+          "n": 300,
+          "buyRatioUsd": 0.608,
+          "netBuyUsd": 3669.64,
+          "uniqueWallets": 108,
+          "repeatBuyers": 46,
+          "anomalous": 0
+        },
+        "wallets": [
+          {
+            "role": "net_buyer",
+            "ageDays": 0.01,
+            "txSample": 15,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "netUsd": 2393.64,
+            "funder": "BovqjCuXXA42p6QL3ALGDAKonCe9nCKE9GhHp5bhesGr",
+            "fundedSol": 1.0038,
+            "funderAgeDays": 0.01
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 0.02,
+            "txSample": 62,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "netUsd": 675.66,
+            "funder": "FWDo9iUpAMd5tgkBUm1UXXUXUmdFAfjoKKoZTYnanW1W",
+            "fundedSol": 1.6763,
+            "funderAgeDays": 0.02
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 0.01,
+            "txSample": 36,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "netUsd": 483.13,
+            "funder": "Bwa1bRT7RK667XZ24ZevHVhc2Tfm9LJauMQGLNXVGCX7",
+            "fundedSol": 73.7057,
+            "funderAgeDays": 0.01
+          },
+          {
+            "role": "top_holder",
+            "ageDays": 0.95,
+            "txSample": 36,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "pct": 0.68,
+            "funder": "HBKwRQEwpUwV3cz5Ch2jxsBt79R24P9oBGWwHxPAZaVF",
+            "fundedSol": 10.8876,
+            "funderAgeDays": 0.95
+          }
+        ],
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        },
+        "conyr": {
+          "fetchedAt": "2026-12-15T15:41:01.472Z",
+          "buyerQuality": {
+            "smartMoneySignal": 0,
+            "totalBuyers": 2355,
+            "tiers": [
+              {
+                "tier": "developing_organic",
+                "buyers": 9,
+                "volumeUsd": null
+              },
+              {
+                "tier": "bot_operated",
+                "buyers": 2,
+                "volumeUsd": null
+              },
+              {
+                "tier": "unrated_new",
+                "buyers": 2344,
+                "volumeUsd": null
+              }
+            ],
+            "volume": {
+              "bot_usd": 867.6563120000001,
+              "farm_funded_usd": 0,
+              "organic_other_usd": 3206.123335,
+              "organic_profitable_usd": 0,
+              "unrated_usd": 222721.3802439996
+            },
+            "windowHours": 24
+          },
+          "bundles": {
+            "count": 32,
+            "openCount": 31,
+            "bundledSupplyPct": 7.87297536788803,
+            "bundledValueUsd": 55369.81628828049,
+            "dominantType": "MultiSlotBuyCohort"
+          },
+          "evidenceUrl": "https://conyr.ai/terminal/token/KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+          "stale": false
+        },
+        "conyrMultiplier": 0.8
+      },
+      "deep": {
+        "trades": {
+          "n": 300,
+          "uniqueWallets": 108,
+          "buyUsd": 10332.16,
+          "sellUsd": 6662.52,
+          "netBuyUsd": 3669.64,
+          "buyRatioUsd": 0.608,
+          "anomalous": 0,
+          "repeatBuyers": 46,
+          "topBuyers": [
+            {
+              "address": "42m4ShY3Hb2t1auGhXJqVpFzubxRe83TGKZUtxee8ETb",
+              "netUsd": 2393.64,
+              "buys": 9,
+              "sells": 0
+            },
+            {
+              "address": "D2RuTJXFCzaqZTNd666h9bLhkEgUwagf4NNxq9Y5Z8jt",
+              "netUsd": 675.66,
+              "buys": 3,
+              "sells": 0
+            },
+            {
+              "address": "3ZqJuVyCtMf2UTwiN8rHSMMkKTC9dG8ED7BP3LdQrxpJ",
+              "netUsd": 483.13,
+              "buys": 3,
+              "sells": 0
+            },
+            {
+              "address": "6eRyW7FZnLab8FNRbjsotUuxkoVkjh25KhZ18BGjaksm",
+              "netUsd": 454.77,
+              "buys": 5,
+              "sells": 0
+            }
+          ],
+          "topSellers": [
+            {
+              "address": "452adkTZTV1SrfYq2jzsiYrBdZ3FG1T2PbG4f5YUKZub",
+              "netUsd": -1579.99,
+              "buys": 0,
+              "sells": 22
+            },
+            {
+              "address": "DtP9PsNhPAhkyVxZ8cMRZ9v9oEBM66osGv5LNKPFxh95",
+              "netUsd": -730.49,
+              "buys": 0,
+              "sells": 5
+            },
+            {
+              "address": "2hxGSx6jCB9MXyC5rs7iY9981MsgcLjDarDHNwLG8YZV",
+              "netUsd": -553.32,
+              "buys": 0,
+              "sells": 3
+            }
+          ]
+        },
+        "wallets": [
+          {
+            "address": "42m4ShY3Hb2t1auGhXJqVpFzubxRe83TGKZUtxee8ETb",
+            "role": "net_buyer",
+            "netUsd": 2393.64,
+            "buys": 9,
+            "ageDays": 0.01,
+            "txSample": 15,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "funder": "BovqjCuXXA42p6QL3ALGDAKonCe9nCKE9GhHp5bhesGr",
+            "fundedSol": 1.0038,
+            "funderNote": null,
+            "funderAgeDays": 0.01
+          },
+          {
+            "address": "D2RuTJXFCzaqZTNd666h9bLhkEgUwagf4NNxq9Y5Z8jt",
+            "role": "net_buyer",
+            "netUsd": 675.66,
+            "buys": 3,
+            "ageDays": 0.02,
+            "txSample": 62,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "funder": "FWDo9iUpAMd5tgkBUm1UXXUXUmdFAfjoKKoZTYnanW1W",
+            "fundedSol": 1.6763,
+            "funderNote": null,
+            "funderAgeDays": 0.02
+          },
+          {
+            "address": "3ZqJuVyCtMf2UTwiN8rHSMMkKTC9dG8ED7BP3LdQrxpJ",
+            "role": "net_buyer",
+            "netUsd": 483.13,
+            "buys": 3,
+            "ageDays": 0.01,
+            "txSample": 36,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "funder": "Bwa1bRT7RK667XZ24ZevHVhc2Tfm9LJauMQGLNXVGCX7",
+            "fundedSol": 73.7057,
+            "funderNote": null,
+            "funderAgeDays": 0.01
+          },
+          {
+            "address": "64EZFUBHvr4XFEF3QfDPp9pup6JeCboHxzZnM2c7JNE6",
+            "role": "top_holder",
+            "pct": 0.68,
+            "ageDays": 0.95,
+            "txSample": 36,
+            "exact": true,
+            "fresh": true,
+            "aged": false,
+            "funder": "HBKwRQEwpUwV3cz5Ch2jxsBt79R24P9oBGWwHxPAZaVF",
+            "fundedSol": 10.8876,
+            "funderNote": null,
+            "funderAgeDays": 0.95
+          }
+        ],
+        "freshTopBuyers": 3,
+        "agedAccumulators": 0,
+        "freshTopHolders": 1,
+        "smartMoneyScore": -2.1,
+        "deepPenalty": 0.884,
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        }
+      },
+      "deepMultiplier": 0.884
+    },
+    {
+      "kind": "solana_dex",
+      "type": "momentum_breakout",
+      "symbol": "LAST",
+      "address": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+      "source": "geckoterminal_trending",
+      "origin": "server_pass",
+      "assetClass": "meme",
+      "entry": 0.0004199,
+      "stop": 0.00033592,
+      "tp1": 0.00062985,
+      "tp2": 0.0008398,
+      "expectedPct": 20,
+      "costPct": 4.69,
+      "netExpectedPct": 15.31,
+      "score": 0.4226,
+      "chSource": "dexscreener",
+      "ch": {
+        "m5": 5.99,
+        "m15": 0,
+        "h1": 27.35,
+        "h6": 176,
+        "h24": 1576
+      },
+      "liq": 41415,
+      "vol24": 491648,
+      "volH1": 57122,
+      "ageMin": 1181,
+      "riskUsd": 0.41,
+      "notional": 2.03,
+      "tier": "micro",
+      "expectedNetUsd": 0.31,
+      "structure": {
+        "rawTop10Pct": 24.4,
+        "top10NonPoolPct": 20.69,
+        "insiderNetworksPct": 2.51,
+        "insiderNetworksCount": 2,
+        "graphInsidersDetected": 13,
+        "lpLockedPct": 100,
+        "lpLockedUsd": 41481,
+        "totalHolders": 2128,
+        "buyRatioH1": 0.57,
+        "buyRatioM5": 0.774,
+        "volAccel": 2.79,
+        "avgTradeH1": 56.11,
+        "liqTurnover": 11.87,
+        "washSuspect": false,
+        "flags": [
+          "conyr_bundle_risk"
+        ],
+        "multiplier": 0.955,
+        "holderDelta": null,
+        "boost": null,
+        "kol": null,
+        "smartMoneyScore": 0.3,
+        "freshTopBuyers": 1,
+        "agedAccumulators": 1,
+        "freshTopHolders": 0,
+        "tradeFlow": {
+          "n": 300,
+          "buyRatioUsd": 0.503,
+          "netBuyUsd": 85.6,
+          "uniqueWallets": 168,
+          "repeatBuyers": 14,
+          "anomalous": 0
+        },
+        "wallets": [
+          {
+            "role": "net_buyer",
+            "ageDays": 0.16,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": true,
+            "aged": false,
+            "netUsd": 618.15,
+            "funder": "CJ1fhvsz9FwFM54JyXpNvAj6dvxtiRQjMhYmG1aQVVX8",
+            "fundedSol": 2.356,
+            "funderAgeDays": 0
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 61.26,
+            "txSample": 382,
+            "exact": true,
+            "fresh": false,
+            "aged": true,
+            "netUsd": 544.25,
+            "funder": "is6MTRHEgyFLNTfYcuV4QBWLjrZBfmhVNYR6ccgr8KV",
+            "fundedSol": 5.2298,
+            "funderAgeDays": 0.17
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 10.4,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "netUsd": 491.27,
+            "funder": "CLTju2gQoCrawFjzzQcWxMwzQxrREpQhEfN7UWKVUmeX",
+            "fundedSol": 0.0151,
+            "funderAgeDays": 5.93
+          },
+          {
+            "role": "top_holder",
+            "ageDays": 12.47,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "pct": 3.5,
+            "funder": "BH3FZ8AKTEgC5USuo81qhBmX1fyD677q9ShN75co3YJo",
+            "fundedSol": 0.006,
+            "funderAgeDays": 0.7
+          }
+        ],
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        },
+        "conyr": {
+          "fetchedAt": "2026-12-15T15:41:03.320Z",
+          "buyerQuality": {
+            "smartMoneySignal": 0.13854217613455025,
+            "totalBuyers": 2620,
+            "tiers": [
+              {
+                "tier": "elite_smart_money",
+                "buyers": 38,
+                "volumeUsd": null
+              },
+              {
+                "tier": "consistent_organic",
+                "buyers": 43,
+                "volumeUsd": null
+              },
+              {
+                "tier": "developing_organic",
+                "buyers": 245,
+                "volumeUsd": null
+              },
+              {
+                "tier": "bot_operated",
+                "buyers": 76,
+                "volumeUsd": null
+              },
+              {
+                "tier": "farm_funded",
+                "buyers": 9,
+                "volumeUsd": null
+              },
+              {
+                "tier": "unrated_new",
+                "buyers": 2209,
+                "volumeUsd": null
+              }
+            ],
+            "volume": {
+              "bot_usd": 54212.44570199999,
+              "farm_funded_usd": 2549.6920069999996,
+              "organic_other_usd": 99847.59531800008,
+              "organic_profitable_usd": 38163.625702,
+              "unrated_usd": 80692.40026799981
+            },
+            "windowHours": 24
+          },
+          "bundles": {
+            "count": 10,
+            "openCount": 6,
+            "bundledSupplyPct": 0.4041236565271159,
+            "bundledValueUsd": 1607.4536122083905,
+            "dominantType": "MultiSlotBuyCohort"
+          },
+          "evidenceUrl": "https://conyr.ai/terminal/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+          "stale": false
+        },
+        "conyrMultiplier": 0.8
+      },
+      "deep": {
+        "trades": {
+          "n": 300,
+          "uniqueWallets": 168,
+          "buyUsd": 6281.16,
+          "sellUsd": 6195.56,
+          "netBuyUsd": 85.6,
+          "buyRatioUsd": 0.503,
+          "anomalous": 0,
+          "repeatBuyers": 14,
+          "topBuyers": [
+            {
+              "address": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
+              "netUsd": 618.15,
+              "buys": 2,
+              "sells": 0
+            },
+            {
+              "address": "FAqhE8P4AyD9TuHkV9GdyMJ12os3niBRWoej14N1be3Q",
+              "netUsd": 544.25,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "zQjJHqX5fPxvefKLdX1hYqxXHG9hH8e1xDhMwKjGpgE",
+              "netUsd": 491.27,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "HejhKUattSy9ypPNvthiTZAqK5CujzRhRqMNyNY47wRM",
+              "netUsd": 290.88,
+              "buys": 1,
+              "sells": 0
+            }
+          ],
+          "topSellers": [
+            {
+              "address": "FtFsZU3CiSK1rdayd1aRR3smZVW83AM6wgtyyuyWLdFV",
+              "netUsd": -664.21,
+              "buys": 0,
+              "sells": 1
+            },
+            {
+              "address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+              "netUsd": -654.15,
+              "buys": 12,
+              "sells": 12
+            },
+            {
+              "address": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+              "netUsd": -437.17,
+              "buys": 20,
+              "sells": 13
+            }
+          ]
+        },
+        "wallets": [
+          {
+            "address": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
+            "role": "net_buyer",
+            "netUsd": 618.15,
+            "buys": 2,
+            "ageDays": 0.16,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": true,
+            "aged": false,
+            "funder": "CJ1fhvsz9FwFM54JyXpNvAj6dvxtiRQjMhYmG1aQVVX8",
+            "fundedSol": 2.356,
+            "funderNote": null,
+            "funderAgeDays": 0
+          },
+          {
+            "address": "FAqhE8P4AyD9TuHkV9GdyMJ12os3niBRWoej14N1be3Q",
+            "role": "net_buyer",
+            "netUsd": 544.25,
+            "buys": 1,
+            "ageDays": 61.26,
+            "txSample": 382,
+            "exact": true,
+            "fresh": false,
+            "aged": true,
+            "funder": "is6MTRHEgyFLNTfYcuV4QBWLjrZBfmhVNYR6ccgr8KV",
+            "fundedSol": 5.2298,
+            "funderNote": null,
+            "funderAgeDays": 0.17
+          },
+          {
+            "address": "zQjJHqX5fPxvefKLdX1hYqxXHG9hH8e1xDhMwKjGpgE",
+            "role": "net_buyer",
+            "netUsd": 491.27,
+            "buys": 1,
+            "ageDays": 10.4,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": "CLTju2gQoCrawFjzzQcWxMwzQxrREpQhEfN7UWKVUmeX",
+            "fundedSol": 0.0151,
+            "funderNote": null,
+            "funderAgeDays": 5.93
+          },
+          {
+            "address": "EjhX8RakDRQzxg8YHAPDvVNPp2eog8bWX26KDmhivBhf",
+            "role": "top_holder",
+            "pct": 3.5,
+            "ageDays": 12.47,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": "BH3FZ8AKTEgC5USuo81qhBmX1fyD677q9ShN75co3YJo",
+            "fundedSol": 0.006,
+            "funderNote": null,
+            "funderAgeDays": 0.7
+          }
+        ],
+        "freshTopBuyers": 1,
+        "agedAccumulators": 1,
+        "freshTopHolders": 0,
+        "smartMoneyScore": 0.3,
+        "deepPenalty": 1,
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        }
+      },
+      "deepMultiplier": 1
+    },
+    {
+      "kind": "solana_dex",
+      "type": "post_listing",
+      "symbol": "BITCAT",
+      "address": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+      "source": "dexscreener_profiles",
+      "origin": "server_pass",
+      "assetClass": "meme",
+      "entry": 0.00008917,
+      "stop": 0.000071336,
+      "tp1": 0.000133755,
+      "tp2": 0.00017834,
+      "expectedPct": 20,
+      "costPct": 4.69,
+      "netExpectedPct": 15.31,
+      "score": 0.3234,
+      "chSource": "dexscreener",
+      "ch": {
+        "m5": 6.07,
+        "m15": 0,
+        "h1": 62.59,
+        "h6": 62.59,
+        "h24": 62.59
+      },
+      "liq": 42075,
+      "vol24": 33621,
+      "volH1": 33621,
+      "ageMin": 20,
+      "riskUsd": 0.41,
+      "notional": 2.03,
+      "tier": "micro",
+      "expectedNetUsd": 0.31,
+      "structure": {
+        "rawTop10Pct": 45.44,
+        "top10NonPoolPct": 23.31,
+        "insiderNetworksPct": 0,
+        "insiderNetworksCount": 0,
+        "graphInsidersDetected": 0,
+        "lpLockedPct": 99.99,
+        "lpLockedUsd": 41704,
+        "totalHolders": 745,
+        "buyRatioH1": 0.668,
+        "buyRatioM5": 0.678,
+        "volAccel": 24,
+        "avgTradeH1": 31.45,
+        "liqTurnover": 0.8,
+        "washSuspect": false,
+        "flags": [
+          "top10_high",
+          "conyr_bundle_risk"
+        ],
+        "multiplier": 0.86,
+        "holderDelta": {
+          "prevAt": "2026-12-15T15:35:34.650Z",
+          "minutesAgo": 5,
+          "newTop": 0,
+          "exited": 0,
+          "increased": 0,
+          "decreased": 0,
+          "newTopPctSum": 0,
+          "exitedPctSum": 0,
+          "holdersPrev": 669,
+          "holdersNow": 745,
+          "holdersDelta": 76,
+          "holdersPerHour": 912,
+          "detail": {
+            "newTop": [],
+            "exited": [],
+            "increased": [],
+            "decreased": []
+          }
+        },
+        "boost": null,
+        "kol": null,
+        "smartMoneyScore": 1,
+        "freshTopBuyers": 0,
+        "agedAccumulators": 1,
+        "freshTopHolders": 0,
+        "tradeFlow": {
+          "n": 300,
+          "buyRatioUsd": 0.479,
+          "netBuyUsd": -419.48,
+          "uniqueWallets": 173,
+          "repeatBuyers": 14,
+          "anomalous": 0
+        },
+        "wallets": [
+          {
+            "role": "net_buyer",
+            "ageDays": 46.6,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": true,
+            "netUsd": 270.53,
+            "funder": "HckQ93Xqjjo8mwt5pNPWvyCTZXQZ858rvzmm7ZRrZg9t",
+            "fundedSol": 0,
+            "funderAgeDays": 0.01
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 27.5,
+            "txSample": 56,
+            "exact": true,
+            "fresh": false,
+            "aged": false,
+            "netUsd": 241.25,
+            "funder": "5g7yNHyGLJ7fiQ9SN9mf47opDnMjc585kqXWt6d7aBWs",
+            "fundedSol": 0.0017,
+            "funderAgeDays": 0.21
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 24.84,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "netUsd": 221.33,
+            "funder": null,
+            "fundedSol": 0,
+            "funderAgeDays": null
+          },
+          {
+            "role": "top_holder",
+            "ageDays": 28.84,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "pct": 2.89,
+            "funder": "DkhG3RUVNLnje4z3e3q7yeJsiYsR4hkygzedjJwzyjpk",
+            "fundedSol": 0.0015,
+            "funderAgeDays": 28.87
+          }
+        ],
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 1
+        },
+        "conyr": {
+          "fetchedAt": "2026-12-15T15:41:05.086Z",
+          "buyerQuality": {
+            "smartMoneySignal": 0.09089941510540868,
+            "totalBuyers": 656,
+            "tiers": [
+              {
+                "tier": "elite_smart_money",
+                "buyers": 13,
+                "volumeUsd": null
+              },
+              {
+                "tier": "consistent_organic",
+                "buyers": 24,
+                "volumeUsd": null
+              },
+              {
+                "tier": "developing_organic",
+                "buyers": 393,
+                "volumeUsd": null
+              },
+              {
+                "tier": "bot_operated",
+                "buyers": 18,
+                "volumeUsd": null
+              },
+              {
+                "tier": "farm_funded",
+                "buyers": 4,
+                "volumeUsd": null
+              },
+              {
+                "tier": "unrated_new",
+                "buyers": 204,
+                "volumeUsd": null
+              }
+            ],
+            "volume": {
+              "bot_usd": 3652.82548,
+              "farm_funded_usd": 413.289449,
+              "organic_other_usd": 36467.78166499997,
+              "organic_profitable_usd": 4418.075698000001,
+              "unrated_usd": 3652.033497000003
+            },
+            "windowHours": 24
+          },
+          "bundles": {
+            "count": 15,
+            "openCount": 13,
+            "bundledSupplyPct": 25.918854463374096,
+            "bundledValueUsd": 19718.08439097647,
+            "dominantType": "MultiSlotBuyCohort"
+          },
+          "evidenceUrl": "https://conyr.ai/terminal/token/HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+          "stale": false
+        },
+        "conyrMultiplier": 0.8
+      },
+      "deep": {
+        "trades": {
+          "n": 300,
+          "uniqueWallets": 173,
+          "buyUsd": 4722.1,
+          "sellUsd": 5141.58,
+          "netBuyUsd": -419.48,
+          "buyRatioUsd": 0.479,
+          "anomalous": 0,
+          "repeatBuyers": 14,
+          "topBuyers": [
+            {
+              "address": "C5Uhiiy3ZrwnmWYGcaoWNJGGP8Lhs7wVmPS3yBLqzRGi",
+              "netUsd": 270.53,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "6vY9vipwjqWTxRhi45pP1aLM8djmCZZUo41Dz7WKBPXD",
+              "netUsd": 241.25,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "HuDEPuh5hxdkgCUquQt6RTzmVDx7cCnycvFYqnnk5vkB",
+              "netUsd": 221.33,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "51huBzbDgxySo5Ww379Nij7cDR5p6bnmzEx2xwwcLfB2",
+              "netUsd": 186.85,
+              "buys": 1,
+              "sells": 0
+            }
+          ],
+          "topSellers": [
+            {
+              "address": "3hrYmGuSV9J3p1hrQDwgsW6Ln3LfhPoizRBispNYtvr3",
+              "netUsd": -307.16,
+              "buys": 0,
+              "sells": 1
+            },
+            {
+              "address": "8a2FqK6Jn2W9VCZjqVxNcSeqcm3ZPoPiSLKTpSgBmr4f",
+              "netUsd": -292.77,
+              "buys": 0,
+              "sells": 1
+            },
+            {
+              "address": "Dijw1vG3vAqCFRHQh1ncwgdQep2qdcemraEFFJMVfXro",
+              "netUsd": -184.28,
+              "buys": 1,
+              "sells": 1
+            }
+          ]
+        },
+        "wallets": [
+          {
+            "address": "C5Uhiiy3ZrwnmWYGcaoWNJGGP8Lhs7wVmPS3yBLqzRGi",
+            "role": "net_buyer",
+            "netUsd": 270.53,
+            "buys": 1,
+            "ageDays": 46.6,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": true,
+            "funder": "HckQ93Xqjjo8mwt5pNPWvyCTZXQZ858rvzmm7ZRrZg9t",
+            "fundedSol": 0,
+            "funderNote": null,
+            "funderAgeDays": 0.01
+          },
+          {
+            "address": "6vY9vipwjqWTxRhi45pP1aLM8djmCZZUo41Dz7WKBPXD",
+            "role": "net_buyer",
+            "netUsd": 241.25,
+            "buys": 1,
+            "ageDays": 27.5,
+            "txSample": 56,
+            "exact": true,
+            "fresh": false,
+            "aged": false,
+            "funder": "5g7yNHyGLJ7fiQ9SN9mf47opDnMjc585kqXWt6d7aBWs",
+            "fundedSol": 0.0017,
+            "funderNote": null,
+            "funderAgeDays": 0.21
+          },
+          {
+            "address": "HuDEPuh5hxdkgCUquQt6RTzmVDx7cCnycvFYqnnk5vkB",
+            "role": "net_buyer",
+            "netUsd": 221.33,
+            "buys": 1,
+            "ageDays": 24.84,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": null,
+            "fundedSol": 0,
+            "funderNote": "no_debit_source"
+          },
+          {
+            "address": "2heJbC32Tpfcb3nbUb5ER61K11FGZVfVGtVnDm6LDogF",
+            "role": "top_holder",
+            "pct": 2.89,
+            "ageDays": 28.84,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": "DkhG3RUVNLnje4z3e3q7yeJsiYsR4hkygzedjJwzyjpk",
+            "fundedSol": 0.0015,
+            "funderNote": null,
+            "funderAgeDays": 28.87
+          }
+        ],
+        "freshTopBuyers": 0,
+        "agedAccumulators": 1,
+        "freshTopHolders": 0,
+        "smartMoneyScore": 1,
+        "deepPenalty": 1,
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 1
+        }
+      },
+      "deepMultiplier": 1
+    },
+    {
+      "kind": "solana_dex",
+      "type": "volume_thrust",
+      "symbol": "Pikku",
+      "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "source": "geckoterminal_trending",
+      "origin": "server_pass",
+      "assetClass": "meme",
+      "entry": 0.0006411,
+      "stop": 0.00051288,
+      "tp1": 0.00096165,
+      "tp2": 0.0012822,
+      "expectedPct": 9.48,
+      "costPct": 4.69,
+      "netExpectedPct": 4.79,
+      "score": 0.1235,
+      "chSource": "gt",
+      "ch": {
+        "m5": -1.09,
+        "m15": 2.25,
+        "h1": 18.07,
+        "h6": 105.94,
+        "h24": 109.81
+      },
+      "liq": 61016,
+      "vol24": 638859,
+      "volH1": 124753,
+      "ageMin": 11377,
+      "riskUsd": 0.41,
+      "notional": 2.03,
+      "tier": "micro",
+      "expectedNetUsd": 0.1,
+      "structure": {
+        "rawTop10Pct": 27.13,
+        "top10NonPoolPct": 23.81,
+        "insiderNetworksPct": 8.08,
+        "insiderNetworksCount": 5,
+        "graphInsidersDetected": 31,
+        "lpLockedPct": 100,
+        "lpLockedUsd": 61705,
+        "totalHolders": 4760,
+        "buyRatioH1": 0.556,
+        "buyRatioM5": 0.585,
+        "volAccel": 4.38,
+        "avgTradeH1": 76.15,
+        "liqTurnover": 10.47,
+        "washSuspect": false,
+        "flags": [
+          "conyr_bundle_risk"
+        ],
+        "multiplier": 0.798,
+        "holderDelta": {
+          "prevAt": "2026-12-15T15:02:18.805Z",
+          "minutesAgo": 39,
+          "newTop": 1,
+          "exited": 1,
+          "increased": 0,
+          "decreased": 0,
+          "newTopPctSum": 1.55,
+          "exitedPctSum": 1.56,
+          "holdersPrev": 4511,
+          "holdersNow": 4760,
+          "holdersDelta": 249,
+          "holdersPerHour": 383.1,
+          "detail": {
+            "newTop": [
+              {
+                "pct": 1.55,
+                "insider": false
+              }
+            ],
+            "exited": [
+              {
+                "prevPct": 1.56
+              }
+            ],
+            "increased": [],
+            "decreased": []
+          }
+        },
+        "boost": null,
+        "kol": null,
+        "smartMoneyScore": 2,
+        "freshTopBuyers": 0,
+        "agedAccumulators": 2,
+        "freshTopHolders": 0,
+        "tradeFlow": {
+          "n": 300,
+          "buyRatioUsd": 0.517,
+          "netBuyUsd": 424.57,
+          "uniqueWallets": 152,
+          "repeatBuyers": 15,
+          "anomalous": 0
+        },
+        "wallets": [
+          {
+            "role": "net_buyer",
+            "ageDays": 13.4,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "netUsd": 756.69,
+            "funder": "BH3FZ8AKTEgC5USuo81qhBmX1fyD677q9ShN75co3YJo",
+            "fundedSol": 0.015,
+            "funderAgeDays": 0.7
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 44.72,
+            "txSample": 28,
+            "exact": true,
+            "fresh": false,
+            "aged": true,
+            "netUsd": 469.23,
+            "funder": "W97m2N12NdSgWu3bppYCPHdXNwz15SDUZNoD5jNFaqH",
+            "fundedSol": 0.0029,
+            "funderAgeDays": 2.36
+          },
+          {
+            "role": "net_buyer",
+            "ageDays": 61.61,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": true,
+            "netUsd": 430.27,
+            "funder": "HckQ93Xqjjo8mwt5pNPWvyCTZXQZ858rvzmm7ZRrZg9t",
+            "fundedSol": 0,
+            "funderAgeDays": 0.01
+          },
+          {
+            "role": "top_holder",
+            "ageDays": 14,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "pct": 3.41,
+            "funder": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "fundedSol": 0.0004,
+            "funderAgeDays": 0
+          }
+        ],
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        },
+        "conyr": {
+          "fetchedAt": "2026-12-15T15:41:06.919Z",
+          "buyerQuality": {
+            "smartMoneySignal": 0.10540880785418393,
+            "totalBuyers": 1665,
+            "tiers": [
+              {
+                "tier": "elite_smart_money",
+                "buyers": 27,
+                "volumeUsd": null
+              },
+              {
+                "tier": "consistent_organic",
+                "buyers": 36,
+                "volumeUsd": null
+              },
+              {
+                "tier": "developing_organic",
+                "buyers": 291,
+                "volumeUsd": null
+              },
+              {
+                "tier": "bot_operated",
+                "buyers": 64,
+                "volumeUsd": null
+              },
+              {
+                "tier": "farm_funded",
+                "buyers": 10,
+                "volumeUsd": null
+              },
+              {
+                "tier": "unrated_new",
+                "buyers": 1237,
+                "volumeUsd": null
+              }
+            ],
+            "volume": {
+              "bot_usd": 50842.317021,
+              "farm_funded_usd": 6430.513787000001,
+              "organic_other_usd": 154891.45598699982,
+              "organic_profitable_usd": 37127.590822,
+              "unrated_usd": 102932.87074899986
+            },
+            "windowHours": 24
+          },
+          "bundles": {
+            "count": 5,
+            "openCount": 4,
+            "bundledSupplyPct": 0.31229997804856735,
+            "bundledValueUsd": 2011.0073158904363,
+            "dominantType": "MultiSlotBuyCohort"
+          },
+          "evidenceUrl": "https://conyr.ai/terminal/token/7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+          "stale": false
+        },
+        "conyrMultiplier": 0.8
+      },
+      "deep": {
+        "trades": {
+          "n": 300,
+          "uniqueWallets": 152,
+          "buyUsd": 6555.34,
+          "sellUsd": 6130.77,
+          "netBuyUsd": 424.57,
+          "buyRatioUsd": 0.517,
+          "anomalous": 0,
+          "repeatBuyers": 15,
+          "topBuyers": [
+            {
+              "address": "G9adg7sYPLHTKqrndMKpgbCNL7dwqRn8pEGsAFZmPPSM",
+              "netUsd": 756.69,
+              "buys": 11,
+              "sells": 0
+            },
+            {
+              "address": "gUinYriGM1qG9WH8i9rd3Zxcy1WnZ8E6cTY9XvDJF5d",
+              "netUsd": 469.23,
+              "buys": 2,
+              "sells": 0
+            },
+            {
+              "address": "GeNH2iCTp3sQZjudjwDC5ZC3aGGMXLWBgTGwCJyXzbMf",
+              "netUsd": 430.27,
+              "buys": 1,
+              "sells": 0
+            },
+            {
+              "address": "HMe5zRnABjEU3mRvics2yQVmUtovGGd4RrGtHkQaNSHL",
+              "netUsd": 278.29,
+              "buys": 1,
+              "sells": 0
+            }
+          ],
+          "topSellers": [
+            {
+              "address": "7VkUdRLBsS4jvFp3Auj4zgsKWPFAmwPwAssMHKY9ukRA",
+              "netUsd": -494.6,
+              "buys": 0,
+              "sells": 1
+            },
+            {
+              "address": "84m7JVo48ZRDnKEBPWjMUcAixHzCAqAYtZGPZCHTBtE2",
+              "netUsd": -431.31,
+              "buys": 0,
+              "sells": 2
+            },
+            {
+              "address": "zQjJHqX5fPxvefKLdX1hYqxXHG9hH8e1xDhMwKjGpgE",
+              "netUsd": -386.79,
+              "buys": 0,
+              "sells": 1
+            }
+          ]
+        },
+        "wallets": [
+          {
+            "address": "G9adg7sYPLHTKqrndMKpgbCNL7dwqRn8pEGsAFZmPPSM",
+            "role": "net_buyer",
+            "netUsd": 756.69,
+            "buys": 11,
+            "ageDays": 13.4,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": "BH3FZ8AKTEgC5USuo81qhBmX1fyD677q9ShN75co3YJo",
+            "fundedSol": 0.015,
+            "funderNote": null,
+            "funderAgeDays": 0.7
+          },
+          {
+            "address": "gUinYriGM1qG9WH8i9rd3Zxcy1WnZ8E6cTY9XvDJF5d",
+            "role": "net_buyer",
+            "netUsd": 469.23,
+            "buys": 2,
+            "ageDays": 44.72,
+            "txSample": 28,
+            "exact": true,
+            "fresh": false,
+            "aged": true,
+            "funder": "W97m2N12NdSgWu3bppYCPHdXNwz15SDUZNoD5jNFaqH",
+            "fundedSol": 0.0029,
+            "funderNote": null,
+            "funderAgeDays": 2.36
+          },
+          {
+            "address": "GeNH2iCTp3sQZjudjwDC5ZC3aGGMXLWBgTGwCJyXzbMf",
+            "role": "net_buyer",
+            "netUsd": 430.27,
+            "buys": 1,
+            "ageDays": 61.61,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": true,
+            "funder": "HckQ93Xqjjo8mwt5pNPWvyCTZXQZ858rvzmm7ZRrZg9t",
+            "fundedSol": 0,
+            "funderNote": null,
+            "funderAgeDays": 0.01
+          },
+          {
+            "address": "7fYBGtk3wK8KYs4phQAgTgpPy1FB524cc5VGfiLyS89X",
+            "role": "top_holder",
+            "pct": 3.41,
+            "ageDays": 14,
+            "txSample": 1000,
+            "exact": false,
+            "fresh": false,
+            "aged": false,
+            "funder": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "fundedSol": 0.0004,
+            "funderNote": null,
+            "funderAgeDays": 0
+          }
+        ],
+        "freshTopBuyers": 0,
+        "agedAccumulators": 2,
+        "freshTopHolders": 0,
+        "smartMoneyScore": 2,
+        "deepPenalty": 1,
+        "funding": {
+          "sharedFunders": [],
+          "freshClusterCount": 0,
+          "unmatched": 0
+        }
+      },
+      "deepMultiplier": 1
+    }
+  ],
+  "watch": [
+    {
+      "symbol": "Punch",
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "price": 0.001212,
+      "liq": 241532,
+      "vol24": 796020,
+      "ageMin": 451120,
+      "holders": 108073,
+      "rawTop10Pct": 20.67,
+      "top10NonPoolPct": 10.88,
+      "insiderNetworksPct": 8.11,
+      "graphInsidersDetected": 1265,
+      "lpLockedPct": 99.98,
+      "buyRatioH1": 0.426,
+      "ch": {
+        "m5": -0.11,
+        "m15": 0,
+        "h1": -7.04,
+        "h6": -3.2,
+        "h24": -39.88
+      },
+      "multiplier": 0.734
+    }
+  ],
+  "kolWatch": [
+    {
+      "symbol": "OPENAI",
+      "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+      "price": 1035.3669901788721,
+      "mcap": 2129562,
+      "liq": 973990,
+      "kolsBuying": 19,
+      "kolsSelling": 4,
+      "netFlowSol": 15.4778,
+      "trades": 134,
+      "signal": "kol_accumulation",
+      "lastActivity": "2026-12-15T14:40:52.000Z"
+    }
+  ],
+  "kol": {
+    "fetchedAt": "2026-12-15T15:01:35.334Z",
+    "stale": false,
+    "tokens": 10
+  },
+  "coingecko": {
+    "fetchedAt": "2026-12-15T15:39:56.387Z",
+    "stale": false,
+    "summary": {
+      "coinsCovered": 25,
+      "trackedMarketCapUsd": 1601989306853,
+      "trackedVolume24hUsd": 127073196102,
+      "top10AvgChange24h": -3.35,
+      "btc": {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "rank": 1,
+        "price": 44945,
+        "marketCap": 904496115837,
+        "volume24h": 38641074258,
+        "change24h": -4.42194,
+        "high24h": 47205,
+        "low24h": 43666
+      },
+      "eth": {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "rank": 3,
+        "price": 1380.33,
+        "marketCap": 168821953448,
+        "volume24h": 11152809706,
+        "change24h": -5.57692,
+        "high24h": 1463.72,
+        "low24h": 1353.79
+      },
+      "sol": {
+        "id": "solana",
+        "symbol": "sol",
+        "name": "Solana",
+        "rank": 7,
+        "price": 55.22,
+        "marketCap": 32883931428,
+        "volume24h": 2978724820,
+        "change24h": -4.33106,
+        "high24h": 57.83,
+        "low24h": 54.74
+      }
+    },
+    "trending": [
+      {
+        "id": "zcash",
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "score": 0
+      },
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "score": 1
+      },
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 103,
+        "score": 2
+      },
+      {
+        "id": "solana",
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "score": 3
+      },
+      {
+        "id": "hyperliquid",
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "score": 4
+      },
+      {
+        "id": "near",
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 25,
+        "score": 5
+      },
+      {
+        "id": "sui",
+        "symbol": "SUI",
+        "name": "Sui",
+        "rank": 36,
+        "score": 6
+      },
+      {
+        "id": "pudgy-penguins",
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 144,
+        "score": 7
+      },
+      {
+        "id": "ark",
+        "symbol": "ARK",
+        "name": "ARK",
+        "rank": 502,
+        "score": 8
+      },
+      {
+        "id": "bittensor",
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 44,
+        "score": 9
+      }
+    ]
+  }
+}
